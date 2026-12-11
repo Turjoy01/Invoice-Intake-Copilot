@@ -1,0 +1,45 @@
+{
+  "source_file": "invoice_11.jpg",
+  "sha256": "e23134068c7d25e5ff08b3637b539fae94cff4cba4b3a11121326887173b9e41",
+  "note": "Hand-verified transcription used as demo fixture and evaluation ground truth.",
+  "extraction": {
+    "is_invoice": true,
+    "supplier_name": "有限会社佐藤商店",
+    "supplier_registration_number": "T2020002000202",
+    "supplier_address": "埼玉県さいたま市大宮区桜木町3-4-5",
+    "invoice_number": "SATO-260205",
+    "issue_date": "令和8年2月5日",
+    "due_date": "令和8年3月31日",
+    "currency": "JPY",
+    "lines": [
+      {
+        "description": "清掃用品一式",
+        "quantity": null,
+        "unit": "式",
+        "unit_price": null,
+        "tax_rate": null,
+        "amount": "34,500"
+      },
+      {
+        "description": "トイレットペーパー",
+        "quantity": "40",
+        "unit": "箱",
+        "unit_price": "1,980",
+        "tax_rate": null,
+        "amount": "79,200"
+      }
+    ],
+    "subtotal": "113,700",
+    "tax_brackets": [
+      {
+        "rate": "10%",
+        "base": "113,700",
+        "tax": "11,370"
+      }
+    ],
+    "total": "125,070",
+    "header_total": "125,070",
+    "annotations": [],
+    "low_confidence_fields": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source_file": "invoice_04.jpg",
+  "sha256": "e96b7baf7f1ea8d92cccfc62efd9dcbf1571125dbca8e466d0f8494ab1e1ae82",
+  "note": "Hand-verified transcription used as demo fixture and evaluation ground truth.",
+  "extraction": {
+    "is_invoice": true,
+    "supplier_name": "有限会社佐藤商店",
+    "supplier_registration_number": "T2020002000202",
+    "supplier_address": "埼玉県さいたま市大宮区桜木町3-4-5",
+    "invoice_number": "SATO-260118",
+    "issue_date": "2026/01/18",
+    "due_date": "2026/03/31",
+    "currency": "JPY",
+    "lines": [
+      {
+        "description": "事務用品セット",
+        "quantity": "15",
+        "unit": "セット",
+        "unit_price": "4,800",
+        "tax_rate": null,
+        "amount": "¥72,000"
+      },
+      {
+        "description": "コピー用紙 A4",
+        "quantity": "60",
+        "unit": "箱",
+        "unit_price": "2,450",
+        "tax_rate": null,
+        "amount": "¥147,000"
+      }
+    ],
+    "subtotal": "¥219,000",
+    "tax_brackets": [
+      {
+        "rate": "10%",
+        "base": "219,000",
+        "tax": "¥21,900"
+      }
+    ],
+    "total": "¥240,900",
+    "header_total": "¥240,900",
+    "annotations": [
+      {
+        "text": "受領 1/20 経理",
+        "kind": "stamp",
+        "affects_field": null,
+        "interpretation": "Received by accounting on Jan 20",
+        "suggested_value": null
+      }
+    ],
+    "low_confidence_fields": []
+  }
+}
