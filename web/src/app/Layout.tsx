@@ -194,9 +194,9 @@ export function Layout() {
           <div className="flex items-center gap-3 min-w-0">
             <h1 className="truncate text-base font-semibold text-slate-900">{breadcrumb}</h1>
             {health && !health.live_ai && (
-              <Badge tone="info" className="hidden sm:inline-flex">
+              <Badge tone="warning" className="hidden sm:inline-flex">
                 <Sparkles className="h-3 w-3" />
-                Demo mode: recorded sample extractions (set GEMINI_API_KEY for live AI)
+                No AI API key configured — set OPENAI_API_KEY in .env
               </Badge>
             )}
           </div>

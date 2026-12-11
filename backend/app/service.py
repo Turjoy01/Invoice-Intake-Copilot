@@ -88,7 +88,7 @@ class InvoiceService:
             "accounting_api": ok,
             "extractor": self.extractor.name,
             "model": self.extractor.model,
-            "live_ai": self.extractor.name == "gemini",
+            "live_ai": self.extractor.name in {"gemini", "openai"},
         }
 
     def stats(self) -> dict[str, Any]:

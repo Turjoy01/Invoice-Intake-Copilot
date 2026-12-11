@@ -9,8 +9,13 @@ ROOT = Path(__file__).resolve().parents[2]
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore")
 
+    openai_api_key: str | None = None
+    openai_model: str = "gpt-4o-mini"
     gemini_api_key: str | None = None
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-flash-lite-latest"
+    local_llm_url: str | None = None
+    local_llm_model: str = "qwen2.5vl:7b"
+    llm_timeout_seconds: float = 15.0
     accounting_url: str = "http://127.0.0.1:8080"
     accounting_api_key: str = "demo-key-1234"
     data_dir: Path = ROOT / "data"
